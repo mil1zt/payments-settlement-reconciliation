@@ -1,0 +1,5 @@
+method,mdr_rate,gst_rate
+UPI,0.0,0.18
+Card,0.018,0.18
+NetBanking,0.015,0.18
+Wallet,0.019,0.18
