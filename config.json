@@ -1,0 +1,8 @@
+{
+  "merchant": "Kaveri Home Goods Pvt Ltd (fictional)",
+  "gateway": "PayNest Payments (fictional)",
+  "period_start": "2026-11-01",
+  "period_end": "2026-11-30",
+  "gst_rate_on_sales": 0.18,
+  "bank_gateway_keyword": "PAYNEST"
+}
