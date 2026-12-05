@@ -1,0 +1,20 @@
+order_id,order_date,payment_method,store_status,order_value,captured_amount,issue,amount_at_stake,action
+KHG-26110152,2026-11-03 11:23:34,Wallet,Paid,1171.0,921.0,Captured amount differs from order value,-250.0,Align store order with gateway
+KHG-26110731,2026-11-15 08:47:38,NetBanking,Paid,11690.0,11440.0,Captured amount differs from order value,-250.0,Align store order with gateway
+KHG-26110104,2026-11-02 20:00:13,Card,Paid,1279.0,1279.0,"Chargeback deducted, not known to store",1279.0,Submit dispute evidence or write off
+KHG-26110224,2026-11-05 07:46:10,Card,Paid,8060.0,8060.0,"Chargeback deducted, not known to store",8060.0,Submit dispute evidence or write off
+KHG-26110212,2026-11-05 09:47:22,Card,Paid,1253.0,1253.0,"Chargeback deducted, not known to store",1253.0,Submit dispute evidence or write off
+KHG-26110173,2026-11-04 18:03:47,UPI,Paid,873.0,1746.0,Customer charged more than once,873.0,Refund the extra charge
+KHG-26110246,2026-11-05 18:10:22,NetBanking,Paid,9893.0,19786.0,Customer charged more than once,9893.0,Refund the extra charge
+KHG-26110385,2026-11-08 16:48:40,UPI,Paid,4044.0,8088.0,Customer charged more than once,4044.0,Refund the extra charge
+KHG-26110581,2026-11-12 22:48:18,UPI,Paid,5859.0,0.0,"Marked paid in store, payment never captured",5859.0,Hold shipment / collect payment
+KHG-26110911,2026-11-19 15:55:07,Card,Paid,4367.0,0.0,"Marked paid in store, payment never captured",4367.0,Hold shipment / collect payment
+KHG-26111086,2026-11-23 14:28:56,UPI,Paid,13549.0,0.0,"Marked paid in store, payment never captured",13549.0,Hold shipment / collect payment
+KHG-26111109,2026-11-23 23:23:36,Card,Paid,2006.0,0.0,"Marked paid in store, payment never captured",2006.0,Hold shipment / collect payment
+KHG-26110046,2026-11-01 10:44:37,UPI,Paid,1340.0,1340.0,"Refund in gateway, not recorded in store",1340.0,Record refund; reverse revenue
+KHG-26110424,2026-11-09 07:05:55,UPI,Paid,11262.0,11262.0,"Refund in gateway, not recorded in store",11262.0,Record refund; reverse revenue
+KHG-26110549,2026-11-12 14:32:56,UPI,Paid,14947.0,14947.0,"Refund in gateway, not recorded in store",14947.0,Record refund; reverse revenue
+KHG-26111033,2026-11-22 18:08:40,Card,Paid,4994.0,4994.0,"Refund in gateway, not recorded in store",4994.0,Record refund; reverse revenue
+KHG-26111029,2026-11-22 18:50:22,Card,Paid,13878.0,13878.0,"Refund in gateway, not recorded in store",13878.0,Record refund; reverse revenue
+KHG-26110437,2026-11-09 14:59:18,NetBanking,Refunded,1720.0,1720.0,"Refund recorded in store, never processed",1720.0,Process refund with gateway
+KHG-26110646,2026-11-14 11:06:19,UPI,Refunded,12246.0,12246.0,"Refund recorded in store, never processed",12246.0,Process refund with gateway
