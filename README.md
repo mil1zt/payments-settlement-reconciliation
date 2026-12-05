@@ -58,9 +58,3 @@ output/                  payments_reconciliation.xlsx and CSV extracts
 
 *Kaveri Home Goods and PayNest are fictional, and all data is simulated. Contract rates are illustrative.*
 
-## Related projects
-
-- [Automated Bank Reconciliation Engine (Python)](https://github.com/mil1zt/bank-reconciliation-engine)
-- [Finance Data Mart in SQL](https://github.com/mil1zt/finance-data-mart-sql)
-- [MIS Dashboard in Power BI](https://github.com/mil1zt/power-bi-mis-dashboard)
-- [Accounting portfolio: close, GST/TDS and audit working papers in Excel](https://github.com/mil1zt/accounting-portfolio)
